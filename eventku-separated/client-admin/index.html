@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Admin - EventKu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="auth-layout admin-auth-bg">
+    <section class="auth-info sliced-left">
+      <div class="mini-logo">EventKu Admin</div>
+      <h1>Panel Admin/Panitia</h1>
+      <p>Kelola data event, peserta, status pendaftaran, dan absensi dalam satu dashboard.</p>
+      <div class="auth-note">
+        <strong>Akun admin:</strong><br />
+        Username: admin<br />
+        Password: admin123
+      </div>
+    </section>
+
+    <section class="auth-panel sliced-right">
+      <a href="http://localhost:3001" class="back-link">← Kembali</a>
+      <h2>Login Admin</h2>
+      <p class="form-subtitle">Masuk sebagai admin untuk mengelola event.</p>
+
+      <form id="adminLoginForm" class="form-card">
+        <label>
+          Username Admin
+          <input type="text" name="username" placeholder="admin" required />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="admin123" required />
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Login Admin</button>
+      </form>
+
+      <div id="messageBox" class="message-box hidden"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 EventKu — Aplikasi Pendaftaran Event Kampus</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

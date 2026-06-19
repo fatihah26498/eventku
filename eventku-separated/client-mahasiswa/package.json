@@ -1,0 +1,16 @@
+{
+  "name": "eventku-client-mahasiswa",
+  "version": "1.0.0",
+  "description": "Client mahasiswa EventKu yang berjalan terpisah pada port 3001.",
+  "main": "client-server.js",
+  "scripts": {
+    "start": "node client-server.js"
+  },
+  "keywords": [
+    "eventku",
+    "client",
+    "mahasiswa"
+  ],
+  "author": "EventKu",
+  "license": "MIT"
+}

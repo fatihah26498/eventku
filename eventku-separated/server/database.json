@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nama": "Administrator EventKu",
+      "nim": "-",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "created_at": "2026-06-18T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nama": "Mahasiswa Demo",
+      "nim": "241101001",
+      "username": "mahasiswa",
+      "password": "mahasiswa123",
+      "role": "mahasiswa",
+      "created_at": "2026-06-18T00:00:00.000Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "judul": "Seminar Teknologi Kampus",
+      "deskripsi": "Seminar pengenalan tren teknologi, pengembangan aplikasi, dan peluang karier di bidang IT.",
+      "tanggal": "2026-07-05",
+      "lokasi": "Aula Kampus Utama",
+      "kuota": 100,
+      "status": "dibuka",
+      "created_at": "2026-06-18T00:00:00.000Z",
+      "updated_at": "2026-06-18T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "judul": "Workshop UI/UX Dasar",
+      "deskripsi": "Pelatihan singkat membuat desain aplikasi menggunakan prinsip UI/UX sederhana.",
+      "tanggal": "2026-07-12",
+      "lokasi": "Lab Komputer 2",
+      "kuota": 35,
+      "status": "dibuka",
+      "created_at": "2026-06-18T00:00:00.000Z",
+      "updated_at": "2026-06-18T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "judul": "Kelas Karier Mahasiswa",
+      "deskripsi": "Sesi sharing persiapan CV, portofolio, dan simulasi interview untuk mahasiswa.",
+      "tanggal": "2026-07-20",
+      "lokasi": "Ruang Seminar Fakultas",
+      "kuota": 50,
+      "status": "dibuka",
+      "created_at": "2026-06-18T00:00:00.000Z",
+      "updated_at": "2026-06-18T00:00:00.000Z"
+    }
+  ],
+  "registrations": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "event_id": 1,
+      "status_daftar": "disetujui",
+      "status_hadir": "belum",
+      "tanggal_daftar": "2026-06-18T23:45:45.805Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "10993bca5b352592d6bee10d6fc8a4e6d582efc01f8dc2d7",
+      "user_id": 1,
+      "created_at": "2026-06-19T04:14:14.429Z"
+    }
+  ]
+}

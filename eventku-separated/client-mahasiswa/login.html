@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Mahasiswa - EventKu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="auth-layout">
+    <section class="auth-info sliced-left">
+      <div class="mini-logo">EventKu</div>
+      <h1>Masuk sebagai Mahasiswa</h1>
+      <p>Gunakan akun mahasiswa untuk melihat event, mendaftar, dan memantau status pendaftaran.</p>
+      <div class="auth-note">
+        <strong>Akun demo:</strong><br />
+        Username: mahasiswa<br />
+        Password: mahasiswa123
+      </div>
+    </section>
+
+    <section class="auth-panel sliced-right">
+      <a href="index.html" class="back-link">← Kembali</a>
+      <h2>Login Mahasiswa</h2>
+      <p class="form-subtitle">Masukkan username dan password kamu.</p>
+
+      <form id="loginForm" class="form-card">
+        <label>
+          Username
+          <input type="text" name="username" placeholder="contoh: mahasiswa" required />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Masukkan password" required />
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Login</button>
+      </form>
+
+      <p class="switch-text">Belum punya akun? <a href="register.html">Register mahasiswa</a></p>
+      <div id="messageBox" class="message-box hidden"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 EventKu — Aplikasi Pendaftaran Event Kampus</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

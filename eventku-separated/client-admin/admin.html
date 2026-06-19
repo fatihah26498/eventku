@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Admin - EventKu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app-bg admin-app-bg">
+  <header class="topbar">
+    <div>
+      <span class="small-label">Client Admin</span>
+      <h1>EventKu Admin</h1>
+    </div>
+    <div class="topbar-actions">
+      <span id="adminName" class="user-chip">Admin</span>
+      <button id="logoutBtn" class="btn btn-outline-light">Logout</button>
+    </div>
+  </header>
+
+  <main class="admin-layout">
+    <section class="content-card form-section">
+      <div class="section-heading">
+        <div>
+          <span class="small-label dark">Event Service</span>
+          <h3 id="formTitle">Tambah Event</h3>
+        </div>
+      </div>
+
+      <form id="eventForm" class="admin-form">
+        <input type="hidden" name="eventId" />
+        <label>
+          Judul Event
+          <input type="text" name="judul" placeholder="Contoh: Seminar Teknologi" required />
+        </label>
+        <label>
+          Deskripsi
+          <textarea name="deskripsi" rows="4" placeholder="Deskripsi singkat event" required></textarea>
+        </label>
+        <div class="two-col">
+          <label>
+            Tanggal
+            <input type="date" name="tanggal" required />
+          </label>
+          <label>
+            Kuota
+            <input type="number" name="kuota" min="1" placeholder="50" required />
+          </label>
+        </div>
+        <label>
+          Lokasi
+          <input type="text" name="lokasi" placeholder="Aula Kampus" required />
+        </label>
+        <label>
+          Status Event
+          <select name="status" required>
+            <option value="dibuka">Dibuka</option>
+            <option value="ditutup">Ditutup</option>
+            <option value="selesai">Selesai</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Simpan Event</button>
+        <button type="button" id="cancelEditBtn" class="btn btn-soft btn-full hidden">Batal Edit</button>
+      </form>
+    </section>
+
+    <section class="content-card admin-main-card">
+      <div class="section-heading">
+        <div>
+          <span class="small-label dark">Dashboard Admin</span>
+          <h3>Kelola Event & Peserta</h3>
+        </div>
+        <button id="refreshBtn" class="btn btn-soft">Refresh</button>
+      </div>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <span id="totalEvents">0</span>
+          <p>Total Event</p>
+        </div>
+        <div class="summary-card">
+          <span id="totalRegistrations">0</span>
+          <p>Total Pendaftar</p>
+        </div>
+        <div class="summary-card">
+          <span id="totalApproved">0</span>
+          <p>Disetujui</p>
+        </div>
+        <div class="summary-card">
+          <span id="totalPresent">0</span>
+          <p>Hadir</p>
+        </div>
+      </div>
+
+      <div id="adminEventList" class="admin-event-list"></div>
+    </section>
+  </main>
+</main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 EventKu — Aplikasi Pendaftaran Event Kampus</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="messageBox" class="floating-message hidden"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Mahasiswa - EventKu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app-bg">
+  <header class="topbar">
+    <div>
+      <span class="small-label">Client Mahasiswa</span>
+      <h1>EventKu</h1>
+    </div>
+    <div class="topbar-actions">
+      <span id="studentName" class="user-chip">Mahasiswa</span>
+      <button id="logoutBtn" class="btn btn-outline-light">Logout</button>
+    </div>
+  </header>
+
+  <main class="dashboard-grid">
+    <section class="hero-dashboard student-hero">
+      <div>
+        <span class="small-label">Pendaftaran Event Kampus</span>
+        <h2>Cari event kampus yang cocok buat kamu.</h2>
+        <p>Daftar event, cek status approval dari admin, dan lihat riwayat keikutsertaan kamu.</p>
+      </div>
+      <div class="hero-stat">
+        <span id="totalMyRegistrations">0</span>
+        <p>Riwayat Event</p>
+      </div>
+    </section>
+
+    <section class="content-card wide-card">
+      <div class="section-heading">
+        <div>
+          <span class="small-label dark">Event Aktif</span>
+          <h3>Daftar Event Kampus</h3>
+        </div>
+        <button id="refreshBtn" class="btn btn-soft">Refresh</button>
+      </div>
+      <div id="eventList" class="event-list"></div>
+    </section>
+
+    <section class="content-card wide-card">
+      <div class="section-heading">
+        <div>
+          <span class="small-label dark">Status Pendaftaran</span>
+          <h3>Riwayat Event Saya</h3>
+        </div>
+      </div>
+      <div id="historyList" class="table-wrap"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 EventKu — Aplikasi Pendaftaran Event Kampus</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="messageBox" class="floating-message hidden"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/mahasiswa.js"></script>
+</body>
+</html>

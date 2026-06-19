@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register Mahasiswa - EventKu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="auth-layout reverse-auth">
+    <section class="auth-panel sliced-left white-panel">
+      <a href="index.html" class="back-link">← Kembali</a>
+      <h2>Register Mahasiswa</h2>
+      <p class="form-subtitle">Buat akun mahasiswa baru untuk daftar event kampus.</p>
+
+      <form id="registerForm" class="form-card">
+        <label>
+          Nama Lengkap
+          <input type="text" name="nama" placeholder="Nama mahasiswa" required />
+        </label>
+        <label>
+          NIM
+          <input type="text" name="nim" placeholder="Contoh: 241101030" required />
+        </label>
+        <label>
+          Username
+          <input type="text" name="username" placeholder="Username login" required />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Password akun" required />
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Register</button>
+      </form>
+
+      <p class="switch-text">Sudah punya akun? <a href="login.html">Login mahasiswa</a></p>
+      <div id="messageBox" class="message-box hidden"></div>
+    </section>
+
+    <section class="auth-info sliced-right">
+      <div class="mini-logo">EventKu</div>
+      <h1>Daftar Event Lebih Mudah</h1>
+      <p>Setelah register, status pendaftaran awal akan masuk sebagai menunggu sampai admin menyetujui.</p>
+      <div class="status-preview">
+        <span class="badge badge-waiting">Menunggu</span>
+        <span class="badge badge-approved">Disetujui</span>
+        <span class="badge badge-rejected">Ditolak</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 EventKu — Aplikasi Pendaftaran Event Kampus</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

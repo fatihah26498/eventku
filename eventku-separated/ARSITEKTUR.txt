@@ -1,0 +1,23 @@
+EventKu - Arsitektur 1 Server Side + 2 Client
+
+1. Server-side / Backend API:
+   - Folder: server
+   - Port: http://localhost:3000/api
+   - Teknologi: Node.js + Express
+   - Service: Auth, Event, Registration, Attendance
+   - Database: JSON file
+
+2. Client Mahasiswa:
+   - Folder: client-mahasiswa
+   - Port: http://localhost:3001
+   - Fungsi: login/register mahasiswa, lihat event, daftar event, cek status pendaftaran.
+
+3. Client Admin:
+   - Folder: client-admin
+   - Port: http://localhost:3002
+   - Fungsi: login admin, tambah/edit/hapus event, approve/reject peserta, tandai hadir/tidak hadir.
+
+Alur:
+Client Mahasiswa (3001) ──┐
+                          ├──> Server API (3000) ──> Service ──> Database JSON
+Client Admin (3002)     ──┘

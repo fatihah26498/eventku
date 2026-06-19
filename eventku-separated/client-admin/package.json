@@ -1,0 +1,16 @@
+{
+  "name": "eventku-client-admin",
+  "version": "1.0.0",
+  "description": "Client admin EventKu yang berjalan terpisah pada port 3002.",
+  "main": "client-server.js",
+  "scripts": {
+    "start": "node client-server.js"
+  },
+  "keywords": [
+    "eventku",
+    "client",
+    "admin"
+  ],
+  "author": "EventKu",
+  "license": "MIT"
+}
